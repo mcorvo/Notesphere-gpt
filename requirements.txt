@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlmodel[sqlite]
+sentence-transformers
+faiss-cpu
+sklearn
+numpy
+pydantic
+transformers
+torch
